@@ -1,0 +1,19 @@
+{
+  "name": "Elektristo — Révision CAP électricien",
+  "short_name": "Elektristo",
+  "description": "Révise ton CAP électricien avec des quiz pédagogiques.",
+  "lang": "fr-FR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101916",
+  "theme_color": "#101916",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

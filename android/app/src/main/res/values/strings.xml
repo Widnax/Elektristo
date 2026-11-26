@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Elektristo</string>
+    <string name="title_activity_main">Elektristo</string>
+    <string name="package_name">fr.elektristo.app</string>
+    <string name="custom_url_scheme">fr.elektristo.app</string>
+</resources>

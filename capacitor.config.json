@@ -1,0 +1,8 @@
+{
+  "appId": "fr.elektristo.app",
+  "appName": "Elektristo",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
