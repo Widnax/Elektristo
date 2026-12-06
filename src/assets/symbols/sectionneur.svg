@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-labelledby="title desc">
+  <title id="title">Repère pédagogique de sectionneur</title>
+  <desc id="desc">Un contact de coupure à couteau sans marquage de protection contre les surintensités ni de courant différentiel.</desc>
+  <g fill="none" stroke="#26324a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 68h78m0 0 31-23m0 23h91"/>
+    <circle cx="98" cy="68" r="4" fill="#26324a"/><circle cx="129" cy="68" r="4" fill="#26324a"/>
+    <path d="M112 45v-20"/>
+    <circle cx="112" cy="20" r="5" fill="#26324a"/>
+  </g>
+</svg>

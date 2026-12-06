@@ -46,7 +46,15 @@ Les questions fournies sont des exemples pédagogiques, pas un résumé officiel
 - AFNOR : https://www.boutique.afnor.org/
 - Éduscol : https://eduscol.education.fr/
 - INRS : https://www.inrs.fr/
+- Norme NF C15-100 Legrand : https://www.legrand.fr/pro/normes-et-reglementations/norme-nf-c-15-100/norme-nf-c-15-100-suivez-le-guide
 
 ## Limites de cette première version
 
 La progression est stockée localement et ne se synchronise pas entre appareils. Les illustrations pédagogiques peuvent être ajoutées sous forme de fichiers dans `public/`, puis référencées dans la question; aucun visuel technique n'est fourni par défaut. Le site utilise Google Fonts lorsqu'une connexion est disponible et reprend une police système en mode hors ligne.
+
+## Projet futur
+Rajouter des questionnaires :
+- avec images
+- symboles
+- schémas
+- calcul

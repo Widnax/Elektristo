@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-labelledby="title desc">
+  <title id="title">Repère pédagogique de fusible</title>
+  <desc id="desc">Un conducteur traversant un petit rectangle, représentation simplifiée d’un élément fusible.</desc>
+  <g fill="none" stroke="#26324a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 60h77m66 0h57"/>
+    <rect x="97" y="43" width="66" height="34" rx="2"/>
+    <path d="m104 60 12-10 12 20 12-20 12 20 6-10"/>
+  </g>
+</svg>

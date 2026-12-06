@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-labelledby="title desc">
+  <title id="title">Repère pédagogique d’interrupteur différentiel</title>
+  <desc id="desc">Un contact de coupure portant le marquage I delta n, sans marquage de protection contre les surintensités.</desc>
+  <g fill="none" stroke="#26324a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M20 68h78m0 0 31-23m0 23h91"/>
+    <circle cx="98" cy="68" r="4" fill="#26324a"/><circle cx="129" cy="68" r="4" fill="#26324a"/>
+    <rect x="79" y="12" width="70" height="30" rx="8" fill="#fff"/>
+  </g>
+  <text x="114" y="34" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#26324a">IΔn</text>
+</svg>
