@@ -57,4 +57,4 @@ Rajouter des questionnaires :
 - avec images
 - symboles
 - schémas
-- calcul
+- calculs
